@@ -1,6 +1,8 @@
 # Adventure Island
 Welcome to the *Adventure Island* wiki!
-> "I am creative and was born in 2018." -Yared (me)
+"I am creative and was born in 2018." -Yared (me)
+
+
 My game is going to be **SO COOL!** Here are the reasons:
 * I have created a story.
 * I have created new powerups.
